@@ -1,32 +1,22 @@
-# Nitika Goyal — Developer Portfolio
+# Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2026-2030
+**Name:** Nitika Goyal  
+**Roll Number:** 2601730131  
+**GitHub:** https://github.com/nitikagoyal-code
+**LinkedIn:** https://www.linkedin.com/in/nitika-goyal-86a017416
 
----
+## About Me
+I am a first-year engineering student interested in programming, web development, Linux, and emerging technologies. This repository documents my technical learning, practical assignments, and projects.
 
-## Repository Index
+## Portfolio Sections
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/nitikagoyal-code/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/nitikagoyal-code/developer-portfolio) | This portfolio index | Markdown | Active |
+1. **Linux/** – Linux commands, system information, and documentation.
+2. **ShellScripts/** – Bash scripts for system information and folder backup automation.
+3. **API/** – REST API interaction, JSON responses, and data extraction using jq.
+4. **Portfolio/** – Personal portfolio website and web development projects.
 
----
+## Screenshots
+The Screenshots/ folder contains evidence of completed practical tasks.
 
-## Current Skills
-
-Python [█████░░░░░] 50%
-
-Linux / Bash [████░░░░░░] 40%
-
-Git / GitHub [█████░░░░░] 50%
-
----
-
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Objective
+To build practical technical skills through programming, automation, GitHub workflows, and hands-on projects.
