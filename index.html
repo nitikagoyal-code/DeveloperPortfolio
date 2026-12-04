@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nitika Goyal | Developer Portfolio</title>
-
     <style>
         * {
             margin: 0;
@@ -17,25 +15,29 @@
         body {
             font-family: Arial, sans-serif;
             background: #f4f7fb;
-            color: #333;
-            line-height: 1.7;
+            color: #263445;
+            line-height: 1.6;
         }
 
         header {
-            background: #1f4e79;
+            background: #17324d;
             color: white;
             text-align: center;
-            padding: 40px 20px;
+            padding: 55px 20px;
         }
 
         header h1 {
-            font-size: 36px;
+            font-size: 38px;
+        }
+
+        header p {
+            margin-top: 10px;
         }
 
         nav {
-            background: #163955;
+            background: #102438;
+            padding: 15px;
             text-align: center;
-            padding: 12px;
         }
 
         nav a {
@@ -45,172 +47,139 @@
         }
 
         section {
-            max-width: 900px;
+            max-width: 950px;
             margin: 30px auto;
-            padding: 25px;
+            padding: 30px;
             background: white;
-            border-radius: 10px;
+            border-radius: 12px;
         }
 
         h2 {
-            color: #1f4e79;
+            color: #2563a6;
             margin-bottom: 15px;
         }
 
-        .project {
-            background: #f0f5fb;
-            padding: 20px;
-            margin: 15px 0;
-            border-radius: 8px;
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
         .skills span {
-            display: inline-block;
-            background: #1f4e79;
-            color: white;
-            padding: 7px 15px;
-            margin: 5px;
+            background: #e1edf8;
+            color: #17324d;
+            padding: 8px 15px;
             border-radius: 20px;
         }
 
-        a {
-            color: #2e75b6;
+        .project {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .project a, #contact a {
+            color: #2563a6;
+            font-weight: bold;
         }
 
         footer {
-            text-align: center;
-            background: #1f4e79;
+            background: #17324d;
             color: white;
+            text-align: center;
             padding: 20px;
-            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                margin: 15px;
+                padding: 20px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Hi, I am Nitika Goyal</h1>
-        <p>B.Tech Computer Science Engineering Student</p>
-        <p>K.R. Mangalam University | Batch 2024–2028</p>
-    </header>
+<header>
+    <h1>Nitika Goyal</h1>
+    <p>B.Tech Computer Science & Engineering</p>
+    <p>K.R. Mangalam University | Batch 2026–2030</p>
+</header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#roadmap">Roadmap</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <section id="about">
-        <h2>About Me</h2>
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a first-year Computer Science and Engineering student
+        interested in programming, web development, Linux and
+        emerging technologies. I enjoy learning through practical
+        projects and continuously improving my technical skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>C</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Linux</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>ESP32</span>
+        <span>Arduino</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="project">
+        <h3>DeveloperPortfolio</h3>
         <p>
-            I am a first-year B.Tech CSE student interested in
-            technology, programming and robotics. I am learning
-            Python, web development and computer science
-            fundamentals. My goal is to develop practical
-            engineering skills by building useful projects.
+            A personal developer portfolio containing my learning
+            roadmap, technical skills, projects and development progress.
         </p>
-    </section>
+        <a href="https://github.com/nitikagoyal-code/DeveloperPortfolio"
+           target="_blank">View on GitHub</a>
+    </div>
+</section>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>GitHub:
+        <a href="https://github.com/nitikagoyal-code">
+            github.com/nitikagoyal-code
+        </a>
+    </p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/nitika-goyal-86a017416">
+            LinkedIn Profile
+        </a>
+    </p>
+    <p>Email: goyalnitika24042008@gmail.com</p>
+</section>
 
-        <div class="skills">
-            <span>Python</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>Linux</span>
-            <span>Markdown</span>
-        </div>
-    </section>
-
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="project">
-            <h3>Plant Growth Monitoring Robot Rover</h3>
-            <p>
-                A robotic rover designed to monitor plant growth
-                using an ultrasonic sensor and ESP32-CAM.
-                The project aims to measure plant height and
-                support automated plant monitoring.
-            </p>
-            <p><strong>Technologies:</strong> ESP32-CAM,
-                Ultrasonic Sensor, L298N Motor Driver</p>
-        </div>
-
-        <div class="project">
-            <h3>Developer Portfolio</h3>
-            <p>
-                A personal portfolio website created using
-                HTML and CSS to showcase my skills, projects
-                and learning journey.
-            </p>
-            <p><strong>Technologies:</strong> HTML, CSS,
-                GitHub Pages</p>
-        </div>
-
-        <div class="project">
-            <h3>CSE103 Lab Work</h3>
-            <p>
-                A collection of lab exercises covering
-                GitHub, Linux commands, shell scripting
-                and API interaction.
-            </p>
-        </div>
-    </section>
-
-    <section id="roadmap">
-        <h2>My Learning Roadmap</h2>
-        <p>
-            I am following Track B and planning my technical
-            development across six semesters.
-        </p>
-
-        <ul>
-            <li>Semester 1: Programming and computer science foundations</li>
-            <li>Semester 2: Data structures and problem solving</li>
-            <li>Semester 3: Databases and web development</li>
-            <li>Semester 4: Specialisation skills and projects</li>
-            <li>Semester 5: Advanced projects and internships</li>
-            <li>Semester 6: Career preparation and final projects</li>
-        </ul>
-
-        <p>
-            <a href="LEARNING_ROADMAP.md">
-                View My Full Learning Roadmap
-            </a>
-        </p>
-    </section>
-
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/nitikagoyal-code">
-                My GitHub Profile
-            </a>
-        </p>
-
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/nitika-goyal-86a017416/">
-                My LinkedIn Profile
-            </a>
-        </p>
-
-        <p>Email: goyalnitika24042008@gmail.com</p>
-    </section>
-
-    <footer>
-        <p>Created by Nitika Goyal | HTML & CSS</p>
-        <p>Hosted using GitHub Pages</p>
-    </footer>
+<footer>
+    <p>© 2026 Nitika Goyal | Developer Portfolio</p>
+</footer>
 
 </body>
 </html>
